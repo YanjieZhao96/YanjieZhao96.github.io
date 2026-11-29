@@ -41,23 +41,6 @@ The complete list is in [Full Publications](#-full-publications).
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <div class="badge">Android Security</div>
-      <img src="images/selected/ghosttap.png" alt="GhostTap teaser figure" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><a href="https://doi.org/10.1145/3830454.3832567"><strong>Demystifying GhostTap: Breaking Android Tapjacking Defenses by Exploiting State Inconsistencies</strong></a><br>
-    <strong>Yanjie Zhao</strong>, Zhiyuan Yang, Weimin Cheng, Sheng Cao, Hao Zhou, Haoyu Wang</p>
-    <p><em>ACM CCS 2026</em> · <a href="https://doi.org/10.1145/3830454.3832567">📄 Paper</a> · <a href="https://ghosttap-android.github.io/">🌐 Website</a></p>
-    <ul>
-      <li>Exploits inconsistent window-state tracking across Binder IPC, window management, animations, and Picture-in-Picture to create invisible “phantom windows” that capture touches. Zero-permission apps bypass every existing tapjacking defense on Android 12–16.</li>
-    </ul>
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
       <div class="badge">LLM Reliability</div>
       <img src="images/selected/beyond-true-false.png" alt="Beyond True or False teaser figure" width="100%">
     </div>
@@ -68,6 +51,23 @@ The complete list is in [Full Publications](#-full-publications).
     <p><em>ICSE 2027</em> · <a href="https://arxiv.org/abs/2602.06687">📄 Paper</a></p>
     <ul>
       <li>Finds that 30.3% of correct LLM vulnerability verdicts still rest on hallucinated or causally flawed reasoning. Builds a reasoning-level benchmark over 149 CWE types, identifies 12 failure modes across 10 LLMs, and proposes <strong>DagVul</strong>, DAG-structured reasoning trained with verifiable-reward RL.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">Android Security</div>
+      <img src="images/selected/ghosttap.png" alt="GhostTap teaser figure" width="100%">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <p><a href="https://doi.org/10.1145/3830454.3832567"><strong>Demystifying GhostTap: Breaking Android Tapjacking Defenses by Exploiting State Inconsistencies</strong></a><br>
+    <strong>Yanjie Zhao</strong>, Zhiyuan Yang, Weimin Cheng, Sheng Cao, Hao Zhou, Haoyu Wang</p>
+    <p><em>ACM CCS 2026</em> · <a href="https://doi.org/10.1145/3830454.3832567">📄 Paper</a> · <a href="https://ghosttap-android.github.io/">🌐 Website</a></p>
+    <ul>
+      <li>Exploits inconsistent window-state tracking across Binder IPC, window management, animations, and Picture-in-Picture to create invisible “phantom windows” that capture touches. Zero-permission apps bypass every existing tapjacking defense on Android 12–16.</li>
     </ul>
   </div>
 </div>
@@ -145,7 +145,7 @@ The complete list is in [Full Publications](#-full-publications).
 </div>
 
 
-<p><small>For a broader map of this space, see <a href="https://dl.acm.org/doi/10.1145/3695988">Large Language Models for Software Engineering: A Systematic Literature Review</a> (<span style="color:#c00">🚀 2k+ Citations</span>).</small></p>
+<p><small>For a broader map of this space, see <a href="https://dl.acm.org/doi/10.1145/3695988">Large Language Models for Software Engineering: A Systematic Literature Review</a> (<span style="color:#c00">🚀 3k+ Citations</span>).</small></p>
 
 
 
@@ -222,7 +222,7 @@ The complete list is in [Full Publications](#-full-publications).
 ## <span style="color:grey">2024</span>
 
 - **Yanjie Zhao**, Xinyi Hou, Shenao Wang, Haoyu Wang. "LLM App Store Analysis: A Vision and Roadmap." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2024*. [📑](https://arxiv.org/abs/2404.12737)
-- Xinyi Hou\*, **Yanjie Zhao\***, Yue Liu, Zhou Yang, Kailong Wang, Li Li, Xiapu Luo, David Lo, John Grundy, Haoyu Wang. "Large Language Models for Software Engineering: A Systematic Literature Review." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2024*. [📑](https://arxiv.org/abs/2308.10620) <span style="color:#c00">🚀 **2k+ Citations**</span>
+- Xinyi Hou\*, **Yanjie Zhao\***, Yue Liu, Zhou Yang, Kailong Wang, Li Li, Xiapu Luo, David Lo, John Grundy, Haoyu Wang. "Large Language Models for Software Engineering: A Systematic Literature Review." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2024*. [📑](https://arxiv.org/abs/2308.10620) <span style="color:#c00">🚀 **3k+ Citations**</span>
 - Shenao Wang, **Yanjie Zhao**, Xinyi Hou, Haoyu Wang. "Large Language Model Supply Chain: A Research Agenda." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2024*. [📑](https://arxiv.org/abs/2404.12736)
 - Daihang Chen, Yonghui Liu, Mingyi Zhou, **Yanjie Zhao**, Haoyu Wang, Shuai Wang, Xiao Chen, Tegawendé F. Bissyandé, Jacques Klein, Li Li. "LLM for Mobile: An Initial Roadmap." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2024*. [📑](https://arxiv.org/abs/2407.06573)
 - Xinyu She\*, **Yanjie Zhao\***, Haoyu Wang. "WaDec: Decompiling WebAssembly Using Large Language Model." *ASE 2024*. [📑](https://arxiv.org/abs/2406.11346)
