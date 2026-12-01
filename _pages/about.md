@@ -41,7 +41,7 @@ The complete list is in [Full Publications](#-full-publications).
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <div class="badge">LLM Reliability</div>
+      <div class="badge">Vulnerability Reasoning</div>
       <img src="images/selected/beyond-true-false.png" alt="Beyond True or False teaser figure" width="100%">
     </div>
   </div>
@@ -58,7 +58,7 @@ The complete list is in [Full Publications](#-full-publications).
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <div class="badge">Android Security</div>
+      <div class="badge">Mobile Security</div>
       <img src="images/selected/ghosttap.png" alt="GhostTap teaser figure" width="100%">
     </div>
   </div>
