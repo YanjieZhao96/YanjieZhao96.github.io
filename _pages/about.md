@@ -155,13 +155,14 @@ The complete list is in [Full Publications](#-full-publications).
 
 ## <span style="color:grey">2027</span>
 
+- **Yanjie Zhao**, Zheng Wang, Jiale Wu, Bohan Liu, Zhuorao Yang, Haoyu Wang. "Demystifying LLM-Mediated Browser Exploitation: From Prompts to Remote Code Execution." *USENIX Security 2027*.
 - Li Lu, **Yanjie Zhao📧**, Hongzhou Rao, Kechi Zhang, Zhou Yang, Haoyu Wang. "Beyond True or False: Why You Can't Trust the Reasoning in LLM-Generated Vulnerability Reports." *ICSE 2027*. [📑](https://arxiv.org/abs/2602.06687)
 - Zhaonan Wu, **Yanjie Zhao📧**, Zhenpeng Chen, Zheng Wang, Haoyu Wang. "Beyond Running Code: Rubric-Driven Agentic Artifact Evaluation." *ICSE 2027*. [📑](https://arxiv.org/abs/2602.02235)
 
 ## <span style="color:grey">2026</span>
 
-- **Yanjie Zhao**, Zhiyuan Yang, Weimin Cheng, Sheng Cao, Hao Zhou, Haoyu Wang. "Demystifying GhostTap: Breaking Android Tapjacking Defenses by Exploiting State Inconsistencies." *ACM CCS 2026*.
-- **Yanjie Zhao**, Shenao Wang, Jian Zhao, Junjie He, Kan Yu, Yayi Wang, Lizhong Bian, Yan Cheng, Haoyu Wang. "‘Wait, My Tool Can't Do That?’ A Fine-Grained Capability Study of Modern Static Taint Analyzers." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2026*.
+- **Yanjie Zhao**, Zhiyuan Yang, Weimin Cheng, Sheng Cao, Hao Zhou, Haoyu Wang. "Demystifying GhostTap: Breaking Android Tapjacking Defenses by Exploiting State Inconsistencies." *ACM CCS 2026*. [📑](https://doi.org/10.1145/3830454.3832567)
+- **Yanjie Zhao**, Shenao Wang, Jian Zhao, Junjie He, Kan Yu, Yayi Wang, Lizhong Bian, Yan Cheng, Haoyu Wang. "‘Wait, My Tool Can't Do That?’ A Fine-Grained Capability Study of Modern Static Taint Analyzers." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2026*. [📑](https://dl.acm.org/doi/pdf/10.1145/3849705)
 - Sheng Cao, Hao Zhou, **Yanjie Zhao**, Tianming Liu, Songzhou Shi, Haoyu Wang. "One Resource to Break Them All: Exploiting Malformed Resources for Permanent Denial-of-Service in Android." *ACM CCS 2026*.
 - Qiang Ke, **Yanjie Zhao📧**, Hongjin Leng, Shengming Zhao, Haoyu Wang. "Not All RAGs Are Created Equal: A Component-Wise Empirical Study for Software Engineering Tasks." *FSE 2026*. [📑](https://arxiv.org/abs/2605.14503)
 - Shenao Wang, Zhao Liu, **Yanjie Zhao**, Quanchen Zou, Haoyu Wang. "VDBFuzz: Understanding and Detecting Crash Bugs in Vector Database Management Systems." *ICSE 2026*. 
