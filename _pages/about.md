@@ -65,7 +65,7 @@ The complete list is in [Full Publications](#-full-publications).
   <div class="paper-box-text">
     <p><a href=""><strong>ShadowUser: Demystifying Cross-User Isolation Vulnerabilities in Android's Privileged System Components</strong></a><br>
     <strong>Yanjie Zhao</strong>, Sheng Cao, Songzhou Shi, Hao Zhou, Haoyu Wang</p>
-    <p><em>NDSS 2027</em> · <a href="">📄 Paper</a>
+    <p><em>NDSS 2027</em> · <a href="">📄 Paper</a></p>
     <ul>
         <li>Characterizes how missing caller-to-user binding and parser mismatches across exported components, Binder IPC, and persisted registries break Android's multi-user isolation. Introduces <strong>ShadowScan</strong>, pairing static carrier-propagation analysis with agentic LLM reasoning to resolve non-local reachability and missing guards.</li>
     </ul>
@@ -163,7 +163,7 @@ The complete list is in [Full Publications](#-full-publications).
 
 ## <span style="color:grey">2026</span>
 
-- **Yanjie Zhao**, Zhiyuan Yang, Weimin Cheng, Sheng Cao, Hao Zhou, Haoyu Wang. "Demystifying GhostTap: Breaking Android Tapjacking Defenses by Exploiting State Inconsistencies." *ACM CCS 2026*. [📑](https://doi.org/10.1145/3830454.3832567)[🌐](https://ghosttap-android.github.io/)
+- **Yanjie Zhao**, Zhiyuan Yang, Weimin Cheng, Sheng Cao, Hao Zhou, Haoyu Wang. "Demystifying GhostTap: Breaking Android Tapjacking Defenses by Exploiting State Inconsistencies." *ACM CCS 2026*. [📑](https://doi.org/10.1145/3830454.3832567) [🌐](https://ghosttap-android.github.io/)
 - **Yanjie Zhao**, Shenao Wang, Jian Zhao, Junjie He, Kan Yu, Yayi Wang, Lizhong Bian, Yan Cheng, Haoyu Wang. "‘Wait, My Tool Can't Do That?’ A Fine-Grained Capability Study of Modern Static Taint Analyzers." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2026*. [📑](https://dl.acm.org/doi/abs/10.1145/3849705)
 - Sheng Cao, Hao Zhou, **Yanjie Zhao**, Tianming Liu, Songzhou Shi, Haoyu Wang. "One Resource to Break Them All: Exploiting Malformed Resources for Permanent Denial-of-Service in Android." *ACM CCS 2026*.
 - Qiang Ke, **Yanjie Zhao📧**, Hongjin Leng, Shengming Zhao, Haoyu Wang. "Not All RAGs Are Created Equal: A Component-Wise Empirical Study for Software Engineering Tasks." *FSE 2026*. [📑](https://arxiv.org/abs/2605.14503)
