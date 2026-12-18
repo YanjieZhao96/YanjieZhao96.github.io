@@ -59,15 +59,15 @@ The complete list is in [Full Publications](#-full-publications).
   <div class="paper-box-image">
     <div>
       <div class="badge">Mobile Security</div>
-      <img src="images/selected/ghosttap.png" alt="GhostTap teaser figure" width="100%">
+      <img src="images/selected/shadowuser.png" alt="ShadowUser teaser figure" width="100%">
     </div>
   </div>
   <div class="paper-box-text">
-    <p><a href="https://doi.org/10.1145/3830454.3832567"><strong>Demystifying GhostTap: Breaking Android Tapjacking Defenses by Exploiting State Inconsistencies</strong></a><br>
-    <strong>Yanjie Zhao</strong>, Zhiyuan Yang, Weimin Cheng, Sheng Cao, Hao Zhou, Haoyu Wang</p>
-    <p><em>ACM CCS 2026</em> · <a href="https://doi.org/10.1145/3830454.3832567">📄 Paper</a> · <a href="https://ghosttap-android.github.io/">🌐 Website</a></p>
+    <p><a href=""><strong>ShadowUser: Demystifying Cross-User Isolation Vulnerabilities in Android's Privileged System Components</strong></a><br>
+    <strong>Yanjie Zhao</strong>, Sheng Cao, Songzhou Shi, Hao Zhou, Haoyu Wang</p>
+    <p><em>NDSS 2027</em> · <a href="">📄 Paper</a> · <a href="">🌐 Website</a></p>
     <ul>
-      <li>Exploits inconsistent window-state tracking across Binder IPC, window management, animations, and Picture-in-Picture to create invisible “phantom windows” that capture touches. Zero-permission apps bypass every existing tapjacking defense on Android 12–16.</li>
+        <li>Exploits missing caller-to-user binding and parser grammar mismatches across exported components, nested Binder IPC carriers, and delimiter-persisted registries to subvert privileged Android deputies. Unprivileged apps in a co-resident profile bypass multi-user isolation to leak private resources, invoke privileged actions, and poison another user's settings.</li>
     </ul>
   </div>
 </div>
