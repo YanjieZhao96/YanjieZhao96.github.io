@@ -155,6 +155,8 @@ The complete list is in [Full Publications](#-full-publications).
 
 ## <span style="color:grey">2027</span>
 
+
+- **Yanjie Zhao**, Sheng Cao, Songzhou Shi, Hao Zhou, Haoyu Wang. "ShadowUser: Demystifying Cross-User Isolation Vulnerabilities in Android's Privileged System Components." *NDSS 2027*.
 - **Yanjie Zhao**, Zheng Wang, Jiale Wu, Bohan Liu, Zhuorao Yang, Haoyu Wang. "Demystifying LLM-Mediated Browser Exploitation: From Prompts to Remote Code Execution." *USENIX Security 2027*.
 - Li Lu, **Yanjie Zhao📧**, Hongzhou Rao, Kechi Zhang, Zhou Yang, Haoyu Wang. "Beyond True or False: Why You Can't Trust the Reasoning in LLM-Generated Vulnerability Reports." *ICSE 2027*. [📑](https://arxiv.org/abs/2602.06687)
 - Zhaonan Wu, **Yanjie Zhao📧**, Zhenpeng Chen, Zheng Wang, Haoyu Wang. "Beyond Running Code: Rubric-Driven Agentic Artifact Evaluation." *ICSE 2027*. [📑](https://arxiv.org/abs/2602.02235)
