@@ -160,6 +160,7 @@ The complete list is in [Full Publications](#-full-publications).
 - **Yanjie Zhao**, Zheng Wang, Jiale Wu, Bohan Liu, Zhuorao Yang, Haoyu Wang. "Demystifying LLM-Mediated Browser Exploitation: From Prompts to Remote Code Execution." *USENIX Security 2027*.
 - Li Lu, **Yanjie Zhao📧**, Hongzhou Rao, Kechi Zhang, Zhou Yang, Haoyu Wang. "Beyond True or False: Why You Can't Trust the Reasoning in LLM-Generated Vulnerability Reports." *ICSE 2027*. [📑](https://arxiv.org/abs/2602.06687)
 - Zhaonan Wu, **Yanjie Zhao📧**, Zhenpeng Chen, Zheng Wang, Haoyu Wang. "Beyond Running Code: Rubric-Driven Agentic Artifact Evaluation." *ICSE 2027*. [📑](https://arxiv.org/abs/2602.02235)
+- Junjie He, Shenao Wang, Xinyi Hou, **Yanjie Zhao**, Zhao Liu, Quanchen Zou, Xiangzheng Zhang, Haoyu Wang. "AgentScan: Detecting Agentic Prompt Injection Chains in LLM  Agent Programs." *ICSE 2027*. 
 
 ## <span style="color:grey">2026</span>
 
