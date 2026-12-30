@@ -11,7 +11,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # 🎃 About Me
 
-I completed my PhD at [Monash University](https://www.monash.edu/) in September 2023, where I was supervised by [Prof. Li Li](http://lilicoding.github.io/) and [Prof. John Grundy](https://sites.google.com/site/johncgrundy/). Prior to that, I obtained my Bachelor's degree from [Beijing University of Posts and Telecommunications](https://www.bupt.edu.cn/) in 2019, where I was advised by [Prof. Haoyu Wang](https://howiepku.github.io/).
+I completed my PhD at [Monash University](https://www.monash.edu/) in September 2023, where I was supervised by [Prof. Li Li](https://lilicoding.github.io/) and [Prof. John Grundy](https://sites.google.com/site/johncgrundy/). Prior to that, I obtained my Bachelor's degree from [Beijing University of Posts and Telecommunications](https://www.bupt.edu.cn/) in 2019, where I was advised by [Prof. Haoyu Wang](https://howiepku.github.io/).
 
 In March 2024, I joined the School of Cyber Science and Engineering, [Huazhong University of Science and Technology](https://hust.edu.cn/), where my collaborating supervisor is [Prof. Haoyu Wang](https://howiepku.github.io/).
 
@@ -241,23 +241,23 @@ The complete list is in [Full Publications](#-full-publications).
 
 ## <span style="color:grey">Papers Published During PhD Studies</span>
 
-- **Yanjie Zhao\***, Tianming Liu\*, Haoyu Wang, Yepang Liu, John Grundy, Li Li. "Are Mobile Advertisements in Compliance with App’s Age Group?" *WWW 2023*. [📑](http://YanjieZhao96.github.io/files/zhao2023mobile.pdf)
-- **Yanjie Zhao**, Li Li, Kui Liu, John Grundy. "Towards Automatically Repairing Compatibility Issues in Published Android Apps." *ICSE 2022*. [📑](http://YanjieZhao96.github.io/files/zhao2022towards.pdf)
-- **Yanjie Zhao**, Li Li, Haoyu Wang, Qiang He, John Grundy. "APIMatchmaker: Matching the Right APIs for Supporting the Development of Android Apps." *IEEE Transactions on Software Engineering (TSE), 2022*. [📑](http://YanjieZhao96.github.io/files/zhao2022apimatchmaker.pdf)
-- Pei Liu\*, **Yanjie Zhao\***, Haipeng Cai, Mattia Fazzini, John Grundy, Li Li. "Automatically Detecting API-induced Compatibility Issues in Android Apps: A Comparative Analysis (Replicability Study)." *ISSTA 2022*. [📑](http://YanjieZhao96.github.io/files/liu2022automatically.pdf)
-- **Yanjie Zhao**, Li Li, Haoyu Wang, Haipeng Cai, Tegawendé F. Bissyandé, Jacques Klein, John Grundy. "On the Impact of Sample Duplication in Machine Learning based Android Malware Detection." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2021*. [📑](http://YanjieZhao96.github.io/files/zhao2021impact.pdf)
-- **Yanjie Zhao**, Li Li, Xiaoyu Sun, Pei Liu, John Grundy. "Icon2Code: Recommending Code Implementations for Android GUI Components." *Information and Software Technology (IST), 2021*. [📑](http://YanjieZhao96.github.io/files/zhao2021icon2code.pdf)
-- **Yanjie Zhao**, Yue Zhang, Haoyu Wang. "Potential Risks Arising from the Absence of Signature Verification in Miniapp Plugins." *The 1st ACM Workshop on Secure and Trustworthy Superapps (SaTS 2023)*. [📑](http://YanjieZhao96.github.io/files/zhao2023potential.pdf)
-- **Yanjie Zhao**, Haoyu Wang, Lei Ma, Yuxin Liu, Li Li, John Grundy. "Knowledge Graphing Git Repositories: A Preliminary Study." *SANER 2019, ERA Track*. [📑](http://YanjieZhao96.github.io/files/zhao2019knowledge.pdf)
-- **Yanjie Zhao**, Li Li, Xiaoyu Sun, Pei Liu, John Grundy. "Code Implementation Recommendation for Android GUI Components." *ICSE 2022, Demonstrations Track*. [📑](http://YanjieZhao96.github.io/files/zhao2022code.pdf)
-- Pei Liu, **Yanjie Zhao**, Mattia Fazzini, Haipeng Cai, John Grundy, Li Li. "Automatically Detecting Incompatible Android APIs." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2023*. [📑](http://YanjieZhao96.github.io/files/liu2023automatically.pdf)
-- Xiaoyu Sun, Xiao Chen, **Yanjie Zhao**, Pei Liu, John Grundy, Li Li. "Mining Android API Usage to Generate Unit Test Cases for Pinpointing Compatibility Issues." *ASE 2022*. [📑](http://YanjieZhao96.github.io/files/sun2022mining.pdf)
-- Tianzhi Ma, **Yanjie Zhao**, Li Li, Liang Liu. "CiD4HMOS: A Solution to HarmonyOS Compatibility Issues." *ASE 2023, Industry Challenge Track*. [📑](http://YanjieZhao96.github.io/files/ma2023cid4hmos.pdf)
+- **Yanjie Zhao\***, Tianming Liu\*, Haoyu Wang, Yepang Liu, John Grundy, Li Li. "Are Mobile Advertisements in Compliance with App’s Age Group?" *WWW 2023*. [📑](https://YanjieZhao96.github.io/files/zhao2023mobile.pdf)
+- **Yanjie Zhao**, Li Li, Kui Liu, John Grundy. "Towards Automatically Repairing Compatibility Issues in Published Android Apps." *ICSE 2022*. [📑](https://YanjieZhao96.github.io/files/zhao2022towards.pdf)
+- **Yanjie Zhao**, Li Li, Haoyu Wang, Qiang He, John Grundy. "APIMatchmaker: Matching the Right APIs for Supporting the Development of Android Apps." *IEEE Transactions on Software Engineering (TSE), 2022*. [📑](https://YanjieZhao96.github.io/files/zhao2022apimatchmaker.pdf)
+- Pei Liu\*, **Yanjie Zhao\***, Haipeng Cai, Mattia Fazzini, John Grundy, Li Li. "Automatically Detecting API-induced Compatibility Issues in Android Apps: A Comparative Analysis (Replicability Study)." *ISSTA 2022*. [📑](https://YanjieZhao96.github.io/files/liu2022automatically.pdf)
+- **Yanjie Zhao**, Li Li, Haoyu Wang, Haipeng Cai, Tegawendé F. Bissyandé, Jacques Klein, John Grundy. "On the Impact of Sample Duplication in Machine Learning based Android Malware Detection." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2021*. [📑](https://YanjieZhao96.github.io/files/zhao2021impact.pdf)
+- **Yanjie Zhao**, Li Li, Xiaoyu Sun, Pei Liu, John Grundy. "Icon2Code: Recommending Code Implementations for Android GUI Components." *Information and Software Technology (IST), 2021*. [📑](https://YanjieZhao96.github.io/files/zhao2021icon2code.pdf)
+- **Yanjie Zhao**, Yue Zhang, Haoyu Wang. "Potential Risks Arising from the Absence of Signature Verification in Miniapp Plugins." *The 1st ACM Workshop on Secure and Trustworthy Superapps (SaTS 2023)*. [📑](https://YanjieZhao96.github.io/files/zhao2023potential.pdf)
+- **Yanjie Zhao**, Haoyu Wang, Lei Ma, Yuxin Liu, Li Li, John Grundy. "Knowledge Graphing Git Repositories: A Preliminary Study." *SANER 2019, ERA Track*. [📑](https://YanjieZhao96.github.io/files/zhao2019knowledge.pdf)
+- **Yanjie Zhao**, Li Li, Xiaoyu Sun, Pei Liu, John Grundy. "Code Implementation Recommendation for Android GUI Components." *ICSE 2022, Demonstrations Track*. [📑](https://YanjieZhao96.github.io/files/zhao2022code.pdf)
+- Pei Liu, **Yanjie Zhao**, Mattia Fazzini, Haipeng Cai, John Grundy, Li Li. "Automatically Detecting Incompatible Android APIs." *ACM Transactions on Software Engineering and Methodology (TOSEM), 2023*. [📑](https://YanjieZhao96.github.io/files/liu2023automatically.pdf)
+- Xiaoyu Sun, Xiao Chen, **Yanjie Zhao**, Pei Liu, John Grundy, Li Li. "Mining Android API Usage to Generate Unit Test Cases for Pinpointing Compatibility Issues." *ASE 2022*. [📑](https://YanjieZhao96.github.io/files/sun2022mining.pdf)
+- Tianzhi Ma, **Yanjie Zhao**, Li Li, Liang Liu. "CiD4HMOS: A Solution to HarmonyOS Compatibility Issues." *ASE 2023, Industry Challenge Track*. [📑](https://YanjieZhao96.github.io/files/ma2023cid4hmos.pdf)
 - Shenao Wang, **Yanjie Zhao**, Kailong Wang, Haoyu Wang. "On the Usage-scenario-based Data Minimization in Mini Programs." *The 2023 ACM Workshop on Secure and Trustworthy Superapps*. 
 - Haonan Hu, Yue Liu, **Yanjie Zhao**, Yonghui Liu, Xiaoyu Sun, Chakkrit Tantithamthavorn, Li Li. "Detecting Temporal Inconsistency in Biased Datasets for Android Malware Detection." *A-Mobile 2023, co-located with ASE 2023*. 
-- Pei Liu, Xiaoyu Sun, **Yanjie Zhao**, Yonghui Liu, John Grundy, Li Li. "A First Look at CI/CD Adoptions in Open-Source Android Apps." *A-Mobile 2022, co-located with ASE 2022*. [📑](http://YanjieZhao96.github.io/files/liu2022first.pdf)
-- Pingfan Kong, Li Li, Jun Gao, Timothée Riom, **Yanjie Zhao**, Tegawendé F. Bissyandé, Jacques Klein. "Anchor: Locating Android Framework-specific Crashing Faults." *Automated Software Engineering (ASEJ), 2021*. [📑](http://YanjieZhao96.github.io/files/kong2021anchor.pdf)
-- Pei Liu, Li Li, **Yanjie Zhao**, Xiaoyu Sun, John Grundy. "AndroZooOpen: Collecting Large-scale Open Source Android Apps for the Research Community." *MSR 2020, Data Track*. [📑](http://YanjieZhao96.github.io/files/liu2020androzooopen.pdf)
+- Pei Liu, Xiaoyu Sun, **Yanjie Zhao**, Yonghui Liu, John Grundy, Li Li. "A First Look at CI/CD Adoptions in Open-Source Android Apps." *A-Mobile 2022, co-located with ASE 2022*. [📑](https://YanjieZhao96.github.io/files/liu2022first.pdf)
+- Pingfan Kong, Li Li, Jun Gao, Timothée Riom, **Yanjie Zhao**, Tegawendé F. Bissyandé, Jacques Klein. "Anchor: Locating Android Framework-specific Crashing Faults." *Automated Software Engineering (ASEJ), 2021*. [📑](https://YanjieZhao96.github.io/files/kong2021anchor.pdf)
+- Pei Liu, Li Li, **Yanjie Zhao**, Xiaoyu Sun, John Grundy. "AndroZooOpen: Collecting Large-scale Open Source Android Apps for the Research Community." *MSR 2020, Data Track*. [📑](https://YanjieZhao96.github.io/files/liu2020androzooopen.pdf)
 
 
 # 📚 Educations
